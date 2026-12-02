@@ -1,0 +1,9 @@
+ssh pi@192.168.1.50
+unzip maintenance-phase1.zip && cd maintenance
+cp .env.example .env && nano .env
+docker compose up -d --build
+
+
+
+************************************
+ đổi mật khẩu file env pass đầu tiên 8 ký tự
